@@ -1,0 +1,10 @@
+===== BLDM Ticket Receipt =====
+Date: 2025-12-11 18:38:39
+Transport: Train
+From: Karachi   To: Islamabad
+Class: First   Quantity: 3
+Add-ons: 
+----------------------------------------
+Total: PKR33,000
+----------------------------------------
+Thank you for booking with BLDM!

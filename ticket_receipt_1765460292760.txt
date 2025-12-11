@@ -1,0 +1,10 @@
+===== BLDM Ticket Receipt =====
+Date: 2025-12-11 18:38:12
+Transport: Train
+From: Karachi   To: Lahore
+Class: Economy   Quantity: 4
+Add-ons: Insurance , Meal
+----------------------------------------
+Total: PKR19,000
+----------------------------------------
+Thank you for booking with BLDM!
